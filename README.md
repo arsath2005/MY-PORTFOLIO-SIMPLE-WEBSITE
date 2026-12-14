@@ -35,5 +35,5 @@ The purpose of this project is to practice front-end web development fundamental
 
 ## Author
 
-Created by ARSATH TECH
+Created by ARSATH 
 
